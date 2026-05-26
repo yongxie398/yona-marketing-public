@@ -1,0 +1,206 @@
+from enum import Enum
+from datetime import datetime
+import logging
+from typing import Dict, Any, Optional
+from uuid import UUID
+import uuid
+
+logger = logging.getLogger(__name__)
+
+
+class EventType(Enum):
+    PRODUCT_VIEW = "product_view"
+    ADD_TO_CART = "add_to_cart"
+    CHECKOUT_STARTED = "checkout_started"
+    PURCHASE_COMPLETED = "purchase_completed"
+    CUSTOMER_CREATED = "customer_created"
+    EMAIL_OPENED = "email_opened"
+    EMAIL_CLICKED = "email_clicked"
+
+
+class EventProcessor:
+    def __init__(self, db_service):
+        self.db = db_service
+
+    async def process_event(self, event_data: Dict[str, Any], store_id: str):
+        logger.info(
+            "Processing event verb=%s store_id=%s",
+            event_data.get("verb"),
+            store_id,
+        )
+
+        validated = await self._validate_shopify_event(event_data)
+        if not validated:
+            logger.error("Invalid Shopify event payload")
+            return {"error": "invalid_event"}
+
+        normalized = self._normalize_event(validated, store_id)
+
+        store_uuid = UUID(store_id)
+
+        external_customer_id = normalized.get("customer_id")
+        internal_customer_id: Optional[UUID] = None
+
+        if external_customer_id:
+            internal_customer = await self._get_internal_customer_by_external_id(
+                store_uuid, str(external_customer_id)
+            )
+
+            if internal_customer:
+                internal_customer_id = internal_customer.id
+
+                if normalized["event_type"] == "customer_updated":
+                    await self._handle_customer_update(
+                        internal_customer_id=internal_customer_id,
+                        store_id=store_uuid,
+                        external_customer_id=str(external_customer_id),
+                    )
+            else:
+                internal_customer_id = await self._create_customer_from_payload(
+                    store_uuid,
+                    external_customer_id,
+                    normalized.get("payload", {}),
+                )
+
+        from app.models.event import EventCreateInternal
+
+        event = EventCreateInternal(
+            store_id=store_uuid,
+            customer_id=internal_customer_id,
+            event_type=normalized["event_type"],
+            occurred_at=normalized["occurred_at"],
+            payload=normalized.get("payload", {}),
+        )
+
+        record = await self.db.create_event(event)
+        logger.info("Event created id=%s", record.id)
+
+        if self._should_trigger_decision_engine(record.event_type):
+            await self._trigger_decision_engine(record)
+
+        return {"success": True, "event_id": record.id}
+
+    async def _validate_shopify_event(self, event: Dict[str, Any]):
+        return event if all(k in event for k in ("id", "timestamp", "verb")) else None
+
+    def _normalize_event(self, raw: Dict[str, Any], store_id: str):
+        customer_id = (
+            raw.get("customer", {}).get("id")
+            or raw.get("payload", {}).get("customer", {}).get("id")
+            or raw.get("payload", {}).get("id")
+        )
+
+        occurred_at = datetime.utcnow()
+        ts = raw.get("timestamp")
+        if ts:
+            if ts.endswith("Z"):
+                ts = ts[:-1] + "+00:00"
+            occurred_at = datetime.fromisoformat(ts)
+
+        return {
+            "id": str(uuid.uuid4()),
+            "store_id": store_id,
+            "customer_id": customer_id,
+            "event_type": self._map_shopify_topic_to_internal_event_type(
+                raw.get("verb"), raw.get("payload")
+            ),
+            "occurred_at": occurred_at,
+            "payload": raw.get("payload", raw),
+        }
+
+    async def _handle_customer_update(
+        self,
+        internal_customer_id: UUID,
+        store_id: UUID,
+        external_customer_id: str,
+    ):
+        from app.services.database_service import DatabaseService
+        from app.services.shopify_graphql_service import ShopifyGraphQLService
+        from app.models.customer import CustomerUpdate
+
+        store = await DatabaseService.get_store(store_id)
+        if not store or not store.access_token:
+            logger.warning("Store missing access token, skipping consent sync")
+            return
+
+        graphql = ShopifyGraphQLService(store.domain, store.access_token)
+
+        try:
+            consent = await graphql.get_customer_email_marketing_consent(
+                external_customer_id
+            )
+        except Exception:
+            logger.exception("GraphQL consent fetch failed")
+            return
+
+        if not consent:
+            logger.warning("No consent data returned for customer %s", external_customer_id)
+            return
+
+        update = CustomerUpdate(
+            email_opt_in=consent["email_opt_in"],
+            sms_opt_in=consent["sms_opt_in"],
+        )
+
+        await self.db.update_customer(internal_customer_id, update)
+
+        logger.info(
+            "Updated customer %s consent email=%s sms=%s",
+            internal_customer_id,
+            consent["email_opt_in"],
+            consent["sms_opt_in"],
+        )
+
+    async def _create_customer_from_payload(
+        self, store_id: UUID, external_customer_id: str, payload: Dict
+    ) -> UUID:
+        from app.models.customer import CustomerCreate
+
+        customer = CustomerCreate(
+            store_id=store_id,
+            external_customer_id=str(external_customer_id),
+            email=payload.get("email", ""),
+            first_name=payload.get("first_name", ""),
+            last_name=payload.get("last_name", ""),
+            email_opt_in=False,
+            sms_opt_in=False,
+        )
+
+        created = await self.db.create_customer(customer)
+        return created.id
+        
+
+    def _should_trigger_decision_engine(self, event_type: str) -> bool:
+        return event_type in {
+            EventType.ADD_TO_CART.value,
+            EventType.CHECKOUT_STARTED.value,
+            EventType.PURCHASE_COMPLETED.value,
+            EventType.PRODUCT_VIEW.value,
+            EventType.CUSTOMER_CREATED.value,
+        }
+
+    async def _get_internal_customer_by_external_id(
+        self, store_id: UUID, external_customer_id: str
+    ):
+        from sqlalchemy import text
+        from app.db import SessionLocal
+        from app.models.customer import Customer
+
+        with SessionLocal() as session:
+            row = session.execute(
+                text(
+                    """
+                    SELECT id, store_id, external_customer_id, email,
+                           first_name, last_name, email_opt_in, sms_opt_in, created_at
+                    FROM customers
+                    WHERE store_id = :store_id
+                      AND external_customer_id = :external_customer_id
+                    """
+                ),
+                {
+                    "store_id": store_id,
+                    "external_customer_id": external_customer_id,
+                },
+            ).fetchone()
+
+            return Customer(*row) if row else None

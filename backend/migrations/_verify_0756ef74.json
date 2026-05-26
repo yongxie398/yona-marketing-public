@@ -1,0 +1,88 @@
+{
+  "stores": [
+    {
+      "id": "0756ef74-3e16-45f0-93c1-8df9bd8b725e",
+      "tenant_id": "f58bd8da-47f0-4e42-b1e5-da7824ae358a",
+      "domain": "yona-prod.myshopify.com",
+      "paused": true,
+      "status": "active",
+      "plan_display_name": "basic"
+    }
+  ],
+  "tenants": [
+    {
+      "id": "f58bd8da-47f0-4e42-b1e5-da7824ae358a",
+      "name": "yona-prod",
+      "plan": "starter",
+      "status": "active"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "bf5bc8d0-3c66-4e2e-a8e1-7147b479bcbd",
+      "plan_id": "4961ace7-8048-49ee-96ef-5255e721e69c",
+      "status": "failed",
+      "shopify_status": "CANCELLED",
+      "cancelled_at": "2026-05-12T23:18:37.721152+00:00",
+      "pending_cancellation": false,
+      "pending_downgrade": false,
+      "current_period_start": "2026-05-13T08:10:54.093616+00:00",
+      "current_period_end": "2026-06-12T08:10:54.093619+00:00"
+    }
+  ],
+  "plans": [
+    {
+      "id": "4961ace7-8048-49ee-96ef-5255e721e69c",
+      "name": "Starter",
+      "slug": "starter",
+      "price_monthly": "0.00",
+      "revenue_share_percentage": "8.00",
+      "free_tier_amount": "200.00"
+    },
+    {
+      "id": "cfdb0e30-fa0d-4f7c-be53-64fa6c4cdc6b",
+      "name": "Growth",
+      "slug": "growth",
+      "price_monthly": "19.00",
+      "revenue_share_percentage": "5.00",
+      "free_tier_amount": "0.00"
+    }
+  ],
+  "billing_summaries": [
+    {
+      "id": "caa88b13-c7f4-4dac-9556-f10d80e19f42",
+      "status": "closed",
+      "free_tier_remaining": "0.00",
+      "fee_percentage": "8.00",
+      "first_month_free_active": true,
+      "billing_period_start": "2026-05-12T05:32:59+00:00",
+      "billing_period_end": "2026-05-12T23:18:37.721152+00:00"
+    },
+    {
+      "id": "64c6f8d9-24f1-457a-84e5-4bf3a5723108",
+      "status": "closed",
+      "free_tier_remaining": "0.00",
+      "fee_percentage": "5.00",
+      "first_month_free_active": false,
+      "billing_period_start": "2026-05-12T03:24:23+00:00",
+      "billing_period_end": "2026-05-12T05:33:01.264253+00:00"
+    },
+    {
+      "id": "6d2ea1ed-5cad-4e8e-a04a-4825a57f443a",
+      "status": "closed",
+      "free_tier_remaining": "0.00",
+      "fee_percentage": "8.00",
+      "first_month_free_active": true,
+      "billing_period_start": "2026-05-12T00:30:25+00:00",
+      "billing_period_end": "2026-05-12T03:24:25.009983+00:00"
+    }
+  ],
+  "billing_quotas": [
+    {
+      "id": "46f266b9-210d-4340-b78e-160450cc3f5b",
+      "monthly_budget": "7.50",
+      "current_monthly_spent": "0.0200",
+      "reset_date": "2026-05-12T05:33:01.264253+00:00"
+    }
+  ]
+}

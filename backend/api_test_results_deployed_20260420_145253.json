@@ -1,0 +1,669 @@
+{
+  "timestamp": "2026-04-20T14:52:53.913351",
+  "environment": "http://127.0.0.1:8000",
+  "test_store_id": "c0bd2655-f86e-4441-bf59-a7080e72f3e5",
+  "sequential": {
+    "Health Check": {
+      "endpoint": "/api/v1/system/health",
+      "method": "GET",
+      "stats": {
+        "count": 5,
+        "success_count": 5,
+        "error_count": 0,
+        "avg_ms": 9.17,
+        "min_ms": 7.76,
+        "max_ms": 10.5,
+        "median_ms": 9.17,
+        "p95_ms": 10.5
+      },
+      "raw_results": [
+        {
+          "name": "Health Check",
+          "path": "/api/v1/system/health",
+          "status_code": 200,
+          "response_time_ms": 9.17,
+          "success": true,
+          "response_size": 104,
+          "error": null
+        },
+        {
+          "name": "Health Check",
+          "path": "/api/v1/system/health",
+          "status_code": 200,
+          "response_time_ms": 9.11,
+          "success": true,
+          "response_size": 104,
+          "error": null
+        },
+        {
+          "name": "Health Check",
+          "path": "/api/v1/system/health",
+          "status_code": 200,
+          "response_time_ms": 7.76,
+          "success": true,
+          "response_size": 104,
+          "error": null
+        },
+        {
+          "name": "Health Check",
+          "path": "/api/v1/system/health",
+          "status_code": 200,
+          "response_time_ms": 9.33,
+          "success": true,
+          "response_size": 104,
+          "error": null
+        },
+        {
+          "name": "Health Check",
+          "path": "/api/v1/system/health",
+          "status_code": 200,
+          "response_time_ms": 10.5,
+          "success": true,
+          "response_size": 104,
+          "error": null
+        }
+      ]
+    },
+    "Store by Domain": {
+      "endpoint": "/api/v1/stores/domain/yona-prod.myshopify.com",
+      "method": "GET",
+      "stats": {
+        "count": 5,
+        "success_count": 5,
+        "error_count": 0,
+        "avg_ms": 25.33,
+        "min_ms": 17.65,
+        "max_ms": 39.12,
+        "median_ms": 23.17,
+        "p95_ms": 39.12
+      },
+      "raw_results": [
+        {
+          "name": "Store by Domain",
+          "path": "/api/v1/stores/domain/yona-prod.myshopify.com",
+          "status_code": 200,
+          "response_time_ms": 39.12,
+          "success": true,
+          "response_size": 1258,
+          "error": null
+        },
+        {
+          "name": "Store by Domain",
+          "path": "/api/v1/stores/domain/yona-prod.myshopify.com",
+          "status_code": 200,
+          "response_time_ms": 26.45,
+          "success": true,
+          "response_size": 1258,
+          "error": null
+        },
+        {
+          "name": "Store by Domain",
+          "path": "/api/v1/stores/domain/yona-prod.myshopify.com",
+          "status_code": 200,
+          "response_time_ms": 20.26,
+          "success": true,
+          "response_size": 1258,
+          "error": null
+        },
+        {
+          "name": "Store by Domain",
+          "path": "/api/v1/stores/domain/yona-prod.myshopify.com",
+          "status_code": 200,
+          "response_time_ms": 17.65,
+          "success": true,
+          "response_size": 1258,
+          "error": null
+        },
+        {
+          "name": "Store by Domain",
+          "path": "/api/v1/stores/domain/yona-prod.myshopify.com",
+          "status_code": 200,
+          "response_time_ms": 23.17,
+          "success": true,
+          "response_size": 1258,
+          "error": null
+        }
+      ]
+    },
+    "Revenue Analytics": {
+      "endpoint": "/api/v1/analytics/revenue/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+      "method": "GET",
+      "stats": {
+        "count": 5,
+        "success_count": 5,
+        "error_count": 0,
+        "avg_ms": 781.66,
+        "min_ms": 334.03,
+        "max_ms": 2539.44,
+        "median_ms": 340.97,
+        "p95_ms": 2539.44
+      },
+      "raw_results": [
+        {
+          "name": "Revenue Analytics",
+          "path": "/api/v1/analytics/revenue/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 2539.44,
+          "success": true,
+          "response_size": 744,
+          "error": null
+        },
+        {
+          "name": "Revenue Analytics",
+          "path": "/api/v1/analytics/revenue/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 339.68,
+          "success": true,
+          "response_size": 744,
+          "error": null
+        },
+        {
+          "name": "Revenue Analytics",
+          "path": "/api/v1/analytics/revenue/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 340.97,
+          "success": true,
+          "response_size": 744,
+          "error": null
+        },
+        {
+          "name": "Revenue Analytics",
+          "path": "/api/v1/analytics/revenue/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 334.03,
+          "success": true,
+          "response_size": 744,
+          "error": null
+        },
+        {
+          "name": "Revenue Analytics",
+          "path": "/api/v1/analytics/revenue/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 354.19,
+          "success": true,
+          "response_size": 744,
+          "error": null
+        }
+      ]
+    },
+    "Agent Performance": {
+      "endpoint": "/api/v1/ai/agent-performance/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=7days",
+      "method": "GET",
+      "stats": {
+        "count": 5,
+        "success_count": 5,
+        "error_count": 0,
+        "avg_ms": 408.58,
+        "min_ms": 336.35,
+        "max_ms": 686.58,
+        "median_ms": 341.6,
+        "p95_ms": 686.58
+      },
+      "raw_results": [
+        {
+          "name": "Agent Performance",
+          "path": "/api/v1/ai/agent-performance/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=7days",
+          "status_code": 200,
+          "response_time_ms": 686.58,
+          "success": true,
+          "response_size": 289,
+          "error": null
+        },
+        {
+          "name": "Agent Performance",
+          "path": "/api/v1/ai/agent-performance/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=7days",
+          "status_code": 200,
+          "response_time_ms": 341.6,
+          "success": true,
+          "response_size": 289,
+          "error": null
+        },
+        {
+          "name": "Agent Performance",
+          "path": "/api/v1/ai/agent-performance/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=7days",
+          "status_code": 200,
+          "response_time_ms": 336.41,
+          "success": true,
+          "response_size": 289,
+          "error": null
+        },
+        {
+          "name": "Agent Performance",
+          "path": "/api/v1/ai/agent-performance/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=7days",
+          "status_code": 200,
+          "response_time_ms": 336.35,
+          "success": true,
+          "response_size": 289,
+          "error": null
+        },
+        {
+          "name": "Agent Performance",
+          "path": "/api/v1/ai/agent-performance/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=7days",
+          "status_code": 200,
+          "response_time_ms": 341.97,
+          "success": true,
+          "response_size": 289,
+          "error": null
+        }
+      ]
+    },
+    "AI Insights": {
+      "endpoint": "/api/v1/ai/insights/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+      "method": "GET",
+      "stats": {
+        "count": 5,
+        "success_count": 5,
+        "error_count": 0,
+        "avg_ms": 430.94,
+        "min_ms": 333.58,
+        "max_ms": 709.77,
+        "median_ms": 375.96,
+        "p95_ms": 709.77
+      },
+      "raw_results": [
+        {
+          "name": "AI Insights",
+          "path": "/api/v1/ai/insights/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 709.77,
+          "success": true,
+          "response_size": 324,
+          "error": null
+        },
+        {
+          "name": "AI Insights",
+          "path": "/api/v1/ai/insights/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 350.31,
+          "success": true,
+          "response_size": 324,
+          "error": null
+        },
+        {
+          "name": "AI Insights",
+          "path": "/api/v1/ai/insights/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 375.96,
+          "success": true,
+          "response_size": 324,
+          "error": null
+        },
+        {
+          "name": "AI Insights",
+          "path": "/api/v1/ai/insights/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 385.06,
+          "success": true,
+          "response_size": 324,
+          "error": null
+        },
+        {
+          "name": "AI Insights",
+          "path": "/api/v1/ai/insights/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 333.58,
+          "success": true,
+          "response_size": 324,
+          "error": null
+        }
+      ]
+    },
+    "Campaign Performance": {
+      "endpoint": "/api/v1/analytics/campaign-performance/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+      "method": "GET",
+      "stats": {
+        "count": 5,
+        "success_count": 5,
+        "error_count": 0,
+        "avg_ms": 462.45,
+        "min_ms": 336.44,
+        "max_ms": 670.91,
+        "median_ms": 339.43,
+        "p95_ms": 670.91
+      },
+      "raw_results": [
+        {
+          "name": "Campaign Performance",
+          "path": "/api/v1/analytics/campaign-performance/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 670.91,
+          "success": true,
+          "response_size": 975,
+          "error": null
+        },
+        {
+          "name": "Campaign Performance",
+          "path": "/api/v1/analytics/campaign-performance/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 628.09,
+          "success": true,
+          "response_size": 975,
+          "error": null
+        },
+        {
+          "name": "Campaign Performance",
+          "path": "/api/v1/analytics/campaign-performance/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 336.44,
+          "success": true,
+          "response_size": 975,
+          "error": null
+        },
+        {
+          "name": "Campaign Performance",
+          "path": "/api/v1/analytics/campaign-performance/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 339.43,
+          "success": true,
+          "response_size": 975,
+          "error": null
+        },
+        {
+          "name": "Campaign Performance",
+          "path": "/api/v1/analytics/campaign-performance/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 337.38,
+          "success": true,
+          "response_size": 975,
+          "error": null
+        }
+      ]
+    },
+    "Performance Chart": {
+      "endpoint": "/api/v1/analytics/performance-chart/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=7days",
+      "method": "GET",
+      "stats": {
+        "count": 5,
+        "success_count": 5,
+        "error_count": 0,
+        "avg_ms": 404.95,
+        "min_ms": 332.3,
+        "max_ms": 674.53,
+        "median_ms": 339.07,
+        "p95_ms": 674.53
+      },
+      "raw_results": [
+        {
+          "name": "Performance Chart",
+          "path": "/api/v1/analytics/performance-chart/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=7days",
+          "status_code": 200,
+          "response_time_ms": 674.53,
+          "success": true,
+          "response_size": 285,
+          "error": null
+        },
+        {
+          "name": "Performance Chart",
+          "path": "/api/v1/analytics/performance-chart/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=7days",
+          "status_code": 200,
+          "response_time_ms": 334.77,
+          "success": true,
+          "response_size": 285,
+          "error": null
+        },
+        {
+          "name": "Performance Chart",
+          "path": "/api/v1/analytics/performance-chart/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=7days",
+          "status_code": 200,
+          "response_time_ms": 344.1,
+          "success": true,
+          "response_size": 285,
+          "error": null
+        },
+        {
+          "name": "Performance Chart",
+          "path": "/api/v1/analytics/performance-chart/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=7days",
+          "status_code": 200,
+          "response_time_ms": 332.3,
+          "success": true,
+          "response_size": 285,
+          "error": null
+        },
+        {
+          "name": "Performance Chart",
+          "path": "/api/v1/analytics/performance-chart/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=7days",
+          "status_code": 200,
+          "response_time_ms": 339.07,
+          "success": true,
+          "response_size": 285,
+          "error": null
+        }
+      ]
+    },
+    "Activity Feed": {
+      "endpoint": "/api/v1/billing/stores/c0bd2655-f86e-4441-bf59-a7080e72f3e5/activity-feed",
+      "method": "GET",
+      "stats": {
+        "count": 5,
+        "success_count": 5,
+        "error_count": 0,
+        "avg_ms": 30.39,
+        "min_ms": 26.89,
+        "max_ms": 33.38,
+        "median_ms": 31.47,
+        "p95_ms": 33.38
+      },
+      "raw_results": [
+        {
+          "name": "Activity Feed",
+          "path": "/api/v1/billing/stores/c0bd2655-f86e-4441-bf59-a7080e72f3e5/activity-feed",
+          "status_code": 200,
+          "response_time_ms": 33.38,
+          "success": true,
+          "response_size": 9991,
+          "error": null
+        },
+        {
+          "name": "Activity Feed",
+          "path": "/api/v1/billing/stores/c0bd2655-f86e-4441-bf59-a7080e72f3e5/activity-feed",
+          "status_code": 200,
+          "response_time_ms": 31.61,
+          "success": true,
+          "response_size": 9991,
+          "error": null
+        },
+        {
+          "name": "Activity Feed",
+          "path": "/api/v1/billing/stores/c0bd2655-f86e-4441-bf59-a7080e72f3e5/activity-feed",
+          "status_code": 200,
+          "response_time_ms": 26.89,
+          "success": true,
+          "response_size": 9991,
+          "error": null
+        },
+        {
+          "name": "Activity Feed",
+          "path": "/api/v1/billing/stores/c0bd2655-f86e-4441-bf59-a7080e72f3e5/activity-feed",
+          "status_code": 200,
+          "response_time_ms": 28.61,
+          "success": true,
+          "response_size": 9991,
+          "error": null
+        },
+        {
+          "name": "Activity Feed",
+          "path": "/api/v1/billing/stores/c0bd2655-f86e-4441-bf59-a7080e72f3e5/activity-feed",
+          "status_code": 200,
+          "response_time_ms": 31.47,
+          "success": true,
+          "response_size": 9991,
+          "error": null
+        }
+      ]
+    }
+  },
+  "concurrent": {
+    "Health Check": {
+      "endpoint": "/api/v1/system/health",
+      "method": "GET",
+      "stats": {
+        "count": 3,
+        "success_count": 3,
+        "error_count": 0,
+        "avg_ms": 20.79,
+        "min_ms": 20.19,
+        "max_ms": 21.24,
+        "median_ms": 20.94,
+        "p95_ms": 21.24
+      },
+      "raw_results": [
+        {
+          "name": "Health Check",
+          "path": "/api/v1/system/health",
+          "status_code": 200,
+          "response_time_ms": 21.24,
+          "success": true,
+          "response_size": 104,
+          "error": null
+        },
+        {
+          "name": "Health Check",
+          "path": "/api/v1/system/health",
+          "status_code": 200,
+          "response_time_ms": 20.94,
+          "success": true,
+          "response_size": 104,
+          "error": null
+        },
+        {
+          "name": "Health Check",
+          "path": "/api/v1/system/health",
+          "status_code": 200,
+          "response_time_ms": 20.19,
+          "success": true,
+          "response_size": 104,
+          "error": null
+        }
+      ]
+    },
+    "Revenue Analytics": {
+      "endpoint": "/api/v1/analytics/revenue/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+      "method": "GET",
+      "stats": {
+        "count": 3,
+        "success_count": 3,
+        "error_count": 0,
+        "avg_ms": 1419.61,
+        "min_ms": 437.34,
+        "max_ms": 2069.87,
+        "median_ms": 1751.61,
+        "p95_ms": 2069.87
+      },
+      "raw_results": [
+        {
+          "name": "Revenue Analytics",
+          "path": "/api/v1/analytics/revenue/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 437.34,
+          "success": true,
+          "response_size": 744,
+          "error": null
+        },
+        {
+          "name": "Revenue Analytics",
+          "path": "/api/v1/analytics/revenue/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 2069.87,
+          "success": true,
+          "response_size": 744,
+          "error": null
+        },
+        {
+          "name": "Revenue Analytics",
+          "path": "/api/v1/analytics/revenue/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 1751.61,
+          "success": true,
+          "response_size": 744,
+          "error": null
+        }
+      ]
+    },
+    "Agent Performance": {
+      "endpoint": "/api/v1/ai/agent-performance/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=7days",
+      "method": "GET",
+      "stats": {
+        "count": 3,
+        "success_count": 3,
+        "error_count": 0,
+        "avg_ms": 349.26,
+        "min_ms": 348.99,
+        "max_ms": 349.57,
+        "median_ms": 349.23,
+        "p95_ms": 349.57
+      },
+      "raw_results": [
+        {
+          "name": "Agent Performance",
+          "path": "/api/v1/ai/agent-performance/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=7days",
+          "status_code": 200,
+          "response_time_ms": 349.23,
+          "success": true,
+          "response_size": 289,
+          "error": null
+        },
+        {
+          "name": "Agent Performance",
+          "path": "/api/v1/ai/agent-performance/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=7days",
+          "status_code": 200,
+          "response_time_ms": 349.57,
+          "success": true,
+          "response_size": 289,
+          "error": null
+        },
+        {
+          "name": "Agent Performance",
+          "path": "/api/v1/ai/agent-performance/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=7days",
+          "status_code": 200,
+          "response_time_ms": 348.99,
+          "success": true,
+          "response_size": 289,
+          "error": null
+        }
+      ]
+    },
+    "AI Insights": {
+      "endpoint": "/api/v1/ai/insights/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+      "method": "GET",
+      "stats": {
+        "count": 3,
+        "success_count": 3,
+        "error_count": 0,
+        "avg_ms": 360.6,
+        "min_ms": 360.02,
+        "max_ms": 361.06,
+        "median_ms": 360.71,
+        "p95_ms": 361.06
+      },
+      "raw_results": [
+        {
+          "name": "AI Insights",
+          "path": "/api/v1/ai/insights/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 361.06,
+          "success": true,
+          "response_size": 324,
+          "error": null
+        },
+        {
+          "name": "AI Insights",
+          "path": "/api/v1/ai/insights/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 360.71,
+          "success": true,
+          "response_size": 324,
+          "error": null
+        },
+        {
+          "name": "AI Insights",
+          "path": "/api/v1/ai/insights/c0bd2655-f86e-4441-bf59-a7080e72f3e5?time_range=30days",
+          "status_code": 200,
+          "response_time_ms": 360.02,
+          "success": true,
+          "response_size": 324,
+          "error": null
+        }
+      ]
+    }
+  }
+}

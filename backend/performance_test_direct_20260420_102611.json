@@ -1,0 +1,763 @@
+{
+  "timestamp": "2026-04-20T10:26:11.579921",
+  "store_id": "c0bd2655-f86e-4441-bf59-a7080e72f3e5",
+  "domain": "yona-prod.myshopify.com",
+  "results": {
+    "health_check": {
+      "stats": {
+        "count": 10,
+        "success_count": 10,
+        "error_count": 0,
+        "avg_ms": 0.43,
+        "min_ms": 0.33,
+        "max_ms": 0.78,
+        "median_ms": 0.4,
+        "p95_ms": 0.78
+      },
+      "raw": [
+        {
+          "name": "Health Check",
+          "success": true,
+          "execution_time_ms": 0.78,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Health Check",
+          "success": true,
+          "execution_time_ms": 0.46,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Health Check",
+          "success": true,
+          "execution_time_ms": 0.45,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Health Check",
+          "success": true,
+          "execution_time_ms": 0.45,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Health Check",
+          "success": true,
+          "execution_time_ms": 0.48,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Health Check",
+          "success": true,
+          "execution_time_ms": 0.34,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Health Check",
+          "success": true,
+          "execution_time_ms": 0.33,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Health Check",
+          "success": true,
+          "execution_time_ms": 0.34,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Health Check",
+          "success": true,
+          "execution_time_ms": 0.33,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Health Check",
+          "success": true,
+          "execution_time_ms": 0.34,
+          "row_count": 1,
+          "error": null
+        }
+      ]
+    },
+    "performance_chart_today": {
+      "stats": {
+        "count": 10,
+        "success_count": 10,
+        "error_count": 0,
+        "avg_ms": 1.41,
+        "min_ms": 0.47,
+        "max_ms": 9.63,
+        "median_ms": 0.47,
+        "p95_ms": 9.63
+      },
+      "raw": [
+        {
+          "name": "Performance Chart Today",
+          "success": true,
+          "execution_time_ms": 9.63,
+          "row_count": 0,
+          "error": null
+        },
+        {
+          "name": "Performance Chart Today",
+          "success": true,
+          "execution_time_ms": 0.6,
+          "row_count": 0,
+          "error": null
+        },
+        {
+          "name": "Performance Chart Today",
+          "success": true,
+          "execution_time_ms": 0.56,
+          "row_count": 0,
+          "error": null
+        },
+        {
+          "name": "Performance Chart Today",
+          "success": true,
+          "execution_time_ms": 0.49,
+          "row_count": 0,
+          "error": null
+        },
+        {
+          "name": "Performance Chart Today",
+          "success": true,
+          "execution_time_ms": 0.47,
+          "row_count": 0,
+          "error": null
+        },
+        {
+          "name": "Performance Chart Today",
+          "success": true,
+          "execution_time_ms": 0.48,
+          "row_count": 0,
+          "error": null
+        },
+        {
+          "name": "Performance Chart Today",
+          "success": true,
+          "execution_time_ms": 0.47,
+          "row_count": 0,
+          "error": null
+        },
+        {
+          "name": "Performance Chart Today",
+          "success": true,
+          "execution_time_ms": 0.47,
+          "row_count": 0,
+          "error": null
+        },
+        {
+          "name": "Performance Chart Today",
+          "success": true,
+          "execution_time_ms": 0.47,
+          "row_count": 0,
+          "error": null
+        },
+        {
+          "name": "Performance Chart Today",
+          "success": true,
+          "execution_time_ms": 0.47,
+          "row_count": 0,
+          "error": null
+        }
+      ]
+    },
+    "performance_chart_revenue": {
+      "stats": {
+        "count": 10,
+        "success_count": 10,
+        "error_count": 0,
+        "avg_ms": 0.82,
+        "min_ms": 0.46,
+        "max_ms": 3.47,
+        "median_ms": 0.49,
+        "p95_ms": 3.47
+      },
+      "raw": [
+        {
+          "name": "Performance Chart Revenue",
+          "success": true,
+          "execution_time_ms": 3.47,
+          "row_count": 0,
+          "error": null
+        },
+        {
+          "name": "Performance Chart Revenue",
+          "success": true,
+          "execution_time_ms": 0.71,
+          "row_count": 0,
+          "error": null
+        },
+        {
+          "name": "Performance Chart Revenue",
+          "success": true,
+          "execution_time_ms": 0.63,
+          "row_count": 0,
+          "error": null
+        },
+        {
+          "name": "Performance Chart Revenue",
+          "success": true,
+          "execution_time_ms": 0.49,
+          "row_count": 0,
+          "error": null
+        },
+        {
+          "name": "Performance Chart Revenue",
+          "success": true,
+          "execution_time_ms": 0.52,
+          "row_count": 0,
+          "error": null
+        },
+        {
+          "name": "Performance Chart Revenue",
+          "success": true,
+          "execution_time_ms": 0.49,
+          "row_count": 0,
+          "error": null
+        },
+        {
+          "name": "Performance Chart Revenue",
+          "success": true,
+          "execution_time_ms": 0.48,
+          "row_count": 0,
+          "error": null
+        },
+        {
+          "name": "Performance Chart Revenue",
+          "success": true,
+          "execution_time_ms": 0.46,
+          "row_count": 0,
+          "error": null
+        },
+        {
+          "name": "Performance Chart Revenue",
+          "success": true,
+          "execution_time_ms": 0.46,
+          "row_count": 0,
+          "error": null
+        },
+        {
+          "name": "Performance Chart Revenue",
+          "success": true,
+          "execution_time_ms": 0.46,
+          "row_count": 0,
+          "error": null
+        }
+      ]
+    },
+    "activity_feed": {
+      "stats": {
+        "count": 10,
+        "success_count": 10,
+        "error_count": 0,
+        "avg_ms": 2.0,
+        "min_ms": 1.03,
+        "max_ms": 10.14,
+        "median_ms": 1.08,
+        "p95_ms": 10.14
+      },
+      "raw": [
+        {
+          "name": "Activity Feed",
+          "success": true,
+          "execution_time_ms": 10.14,
+          "row_count": 28,
+          "error": null
+        },
+        {
+          "name": "Activity Feed",
+          "success": true,
+          "execution_time_ms": 1.16,
+          "row_count": 28,
+          "error": null
+        },
+        {
+          "name": "Activity Feed",
+          "success": true,
+          "execution_time_ms": 1.05,
+          "row_count": 28,
+          "error": null
+        },
+        {
+          "name": "Activity Feed",
+          "success": true,
+          "execution_time_ms": 1.03,
+          "row_count": 28,
+          "error": null
+        },
+        {
+          "name": "Activity Feed",
+          "success": true,
+          "execution_time_ms": 1.12,
+          "row_count": 28,
+          "error": null
+        },
+        {
+          "name": "Activity Feed",
+          "success": true,
+          "execution_time_ms": 1.16,
+          "row_count": 28,
+          "error": null
+        },
+        {
+          "name": "Activity Feed",
+          "success": true,
+          "execution_time_ms": 1.08,
+          "row_count": 28,
+          "error": null
+        },
+        {
+          "name": "Activity Feed",
+          "success": true,
+          "execution_time_ms": 1.09,
+          "row_count": 28,
+          "error": null
+        },
+        {
+          "name": "Activity Feed",
+          "success": true,
+          "execution_time_ms": 1.08,
+          "row_count": 28,
+          "error": null
+        },
+        {
+          "name": "Activity Feed",
+          "success": true,
+          "execution_time_ms": 1.07,
+          "row_count": 28,
+          "error": null
+        }
+      ]
+    },
+    "revenue_analytics": {
+      "stats": {
+        "count": 10,
+        "success_count": 10,
+        "error_count": 0,
+        "avg_ms": 0.56,
+        "min_ms": 0.46,
+        "max_ms": 1.08,
+        "median_ms": 0.48,
+        "p95_ms": 1.08
+      },
+      "raw": [
+        {
+          "name": "Revenue Analytics",
+          "success": true,
+          "execution_time_ms": 1.08,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Revenue Analytics",
+          "success": true,
+          "execution_time_ms": 0.49,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Revenue Analytics",
+          "success": true,
+          "execution_time_ms": 0.47,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Revenue Analytics",
+          "success": true,
+          "execution_time_ms": 0.47,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Revenue Analytics",
+          "success": true,
+          "execution_time_ms": 0.46,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Revenue Analytics",
+          "success": true,
+          "execution_time_ms": 0.71,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Revenue Analytics",
+          "success": true,
+          "execution_time_ms": 0.52,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Revenue Analytics",
+          "success": true,
+          "execution_time_ms": 0.48,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Revenue Analytics",
+          "success": true,
+          "execution_time_ms": 0.48,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Revenue Analytics",
+          "success": true,
+          "execution_time_ms": 0.47,
+          "row_count": 1,
+          "error": null
+        }
+      ]
+    },
+    "campaign_performance": {
+      "stats": {
+        "count": 10,
+        "success_count": 10,
+        "error_count": 0,
+        "avg_ms": 1.39,
+        "min_ms": 0.97,
+        "max_ms": 3.65,
+        "median_ms": 1.06,
+        "p95_ms": 3.65
+      },
+      "raw": [
+        {
+          "name": "Campaign Performance",
+          "success": true,
+          "execution_time_ms": 3.65,
+          "row_count": 6,
+          "error": null
+        },
+        {
+          "name": "Campaign Performance",
+          "success": true,
+          "execution_time_ms": 1.06,
+          "row_count": 6,
+          "error": null
+        },
+        {
+          "name": "Campaign Performance",
+          "success": true,
+          "execution_time_ms": 0.98,
+          "row_count": 6,
+          "error": null
+        },
+        {
+          "name": "Campaign Performance",
+          "success": true,
+          "execution_time_ms": 0.97,
+          "row_count": 6,
+          "error": null
+        },
+        {
+          "name": "Campaign Performance",
+          "success": true,
+          "execution_time_ms": 0.97,
+          "row_count": 6,
+          "error": null
+        },
+        {
+          "name": "Campaign Performance",
+          "success": true,
+          "execution_time_ms": 1.66,
+          "row_count": 6,
+          "error": null
+        },
+        {
+          "name": "Campaign Performance",
+          "success": true,
+          "execution_time_ms": 1.07,
+          "row_count": 6,
+          "error": null
+        },
+        {
+          "name": "Campaign Performance",
+          "success": true,
+          "execution_time_ms": 0.98,
+          "row_count": 6,
+          "error": null
+        },
+        {
+          "name": "Campaign Performance",
+          "success": true,
+          "execution_time_ms": 1.19,
+          "row_count": 6,
+          "error": null
+        },
+        {
+          "name": "Campaign Performance",
+          "success": true,
+          "execution_time_ms": 1.35,
+          "row_count": 6,
+          "error": null
+        }
+      ]
+    },
+    "store_by_domain": {
+      "stats": {
+        "count": 10,
+        "success_count": 10,
+        "error_count": 0,
+        "avg_ms": 0.46,
+        "min_ms": 0.23,
+        "max_ms": 2.37,
+        "median_ms": 0.25,
+        "p95_ms": 2.37
+      },
+      "raw": [
+        {
+          "name": "Store by Domain",
+          "success": true,
+          "execution_time_ms": 2.37,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Store by Domain",
+          "success": true,
+          "execution_time_ms": 0.32,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Store by Domain",
+          "success": true,
+          "execution_time_ms": 0.25,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Store by Domain",
+          "success": true,
+          "execution_time_ms": 0.25,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Store by Domain",
+          "success": true,
+          "execution_time_ms": 0.23,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Store by Domain",
+          "success": true,
+          "execution_time_ms": 0.23,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Store by Domain",
+          "success": true,
+          "execution_time_ms": 0.26,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Store by Domain",
+          "success": true,
+          "execution_time_ms": 0.23,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Store by Domain",
+          "success": true,
+          "execution_time_ms": 0.23,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Store by Domain",
+          "success": true,
+          "execution_time_ms": 0.26,
+          "row_count": 1,
+          "error": null
+        }
+      ]
+    },
+    "agent_performance": {
+      "stats": {
+        "count": 10,
+        "success_count": 10,
+        "error_count": 0,
+        "avg_ms": 0.45,
+        "min_ms": 0.36,
+        "max_ms": 0.97,
+        "median_ms": 0.39,
+        "p95_ms": 0.97
+      },
+      "raw": [
+        {
+          "name": "Agent Performance",
+          "success": true,
+          "execution_time_ms": 0.97,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Agent Performance",
+          "success": true,
+          "execution_time_ms": 0.39,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Agent Performance",
+          "success": true,
+          "execution_time_ms": 0.38,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Agent Performance",
+          "success": true,
+          "execution_time_ms": 0.36,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Agent Performance",
+          "success": true,
+          "execution_time_ms": 0.42,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Agent Performance",
+          "success": true,
+          "execution_time_ms": 0.44,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Agent Performance",
+          "success": true,
+          "execution_time_ms": 0.38,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Agent Performance",
+          "success": true,
+          "execution_time_ms": 0.37,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Agent Performance",
+          "success": true,
+          "execution_time_ms": 0.4,
+          "row_count": 1,
+          "error": null
+        },
+        {
+          "name": "Agent Performance",
+          "success": true,
+          "execution_time_ms": 0.38,
+          "row_count": 1,
+          "error": null
+        }
+      ]
+    },
+    "materialized_view": {
+      "stats": {
+        "count": 10,
+        "success_count": 10,
+        "error_count": 0,
+        "avg_ms": 0.82,
+        "min_ms": 0.25,
+        "max_ms": 5.86,
+        "median_ms": 0.25,
+        "p95_ms": 5.86
+      },
+      "raw": [
+        {
+          "name": "Materialized View",
+          "success": true,
+          "execution_time_ms": 5.86,
+          "row_count": 16,
+          "error": null
+        },
+        {
+          "name": "Materialized View",
+          "success": true,
+          "execution_time_ms": 0.29,
+          "row_count": 16,
+          "error": null
+        },
+        {
+          "name": "Materialized View",
+          "success": true,
+          "execution_time_ms": 0.26,
+          "row_count": 16,
+          "error": null
+        },
+        {
+          "name": "Materialized View",
+          "success": true,
+          "execution_time_ms": 0.25,
+          "row_count": 16,
+          "error": null
+        },
+        {
+          "name": "Materialized View",
+          "success": true,
+          "execution_time_ms": 0.25,
+          "row_count": 16,
+          "error": null
+        },
+        {
+          "name": "Materialized View",
+          "success": true,
+          "execution_time_ms": 0.25,
+          "row_count": 16,
+          "error": null
+        },
+        {
+          "name": "Materialized View",
+          "success": true,
+          "execution_time_ms": 0.25,
+          "row_count": 16,
+          "error": null
+        },
+        {
+          "name": "Materialized View",
+          "success": true,
+          "execution_time_ms": 0.25,
+          "row_count": 16,
+          "error": null
+        },
+        {
+          "name": "Materialized View",
+          "success": true,
+          "execution_time_ms": 0.25,
+          "row_count": 16,
+          "error": null
+        },
+        {
+          "name": "Materialized View",
+          "success": true,
+          "execution_time_ms": 0.25,
+          "row_count": 16,
+          "error": null
+        }
+      ]
+    }
+  }
+}

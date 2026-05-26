@@ -1,0 +1,39 @@
+================================================================================
+INTEGRATION TEST REPORT
+Store ID: c0bd2655-f86e-4441-bf59-a7080e72f3e5
+Generated: 2026-03-30 11:26:47
+================================================================================
+
+Store Information:
+  Name: yona-prod
+  Brand Tone: professional
+  Domain: yona-prod.myshopify.com
+
+Test Results: 12/12 passed
+
+PASS: Test 1: Store Configuration
+  Details: Brand: professional
+PASS: Test 2: Content Templates
+  Details: 5 templates
+PASS: Test 2: AI Prompt Templates
+  Details: 5 templates
+PASS: Test 3: Cart Abandonment
+  Details: Generated with 2 items
+PASS: Test 4: Checkout Abandonment
+  Details: Generated with 2 items
+PASS: Test 5: Post-Purchase
+  Details: Generated with 2 items
+PASS: Test 5b: Browse Abandonment
+  Details: Generated with 1 items
+PASS: Test 5c: Re-engagement
+  Details: Generated without products
+PASS: Test 5d: Shopify Images
+  Details: API connection verified
+PASS: Test 6: Brand Voice
+  Details: Analyzed 5 emails
+PASS: Test 7: Product Images
+  Details: Checked 5 emails
+PASS: Test 8: HTML Validation
+  Details: Validated 5 emails
+
+================================================================================
